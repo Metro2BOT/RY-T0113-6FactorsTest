@@ -5,13 +5,16 @@ export default defineConfig({
   plugins: [react()],
   server: {
     host: '0.0.0.0',
-    port: process.env.PORT || 3000,
-    allowedHosts: 'all'
+    port: process.env.PORT || 3000
   },
   preview: {
     host: '0.0.0.0',
     port: process.env.PORT || 3000,
-    allowedHosts: 'all'
+    allowedHosts: [
+      'localhost',
+      '.railway.app',
+      'ry-t0113-6factorstest-production.up.railway.app'
+    ]
   },
   build: {
     outDir: 'dist'
